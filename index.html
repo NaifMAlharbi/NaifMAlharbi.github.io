@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Naif Portfolio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://naifmalharbi.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2215%22%20fill%3D%22%23ffc93c%22%2F%3E%3Cpath%20d%3D%22M17%2048V16h8l14%2019V16h8v32h-8L25%2029v19z%22%20fill%3D%22%23071c26%22%2F%3E%3C%2Fsvg%3E">
+<meta property="og:type" content="website"><meta property="og:url" content="https://naifmalharbi.github.io/"><meta property="og:title" content="Naif Portfolio"><meta property="og:site_name" content="Naif Portfolio"><meta property="og:description" content="AI Engineer and Forward Deployed Engineer (FDE) in Riyadh. Computer vision, Arabic NLP and generative AI projects."><meta property="og:image" content="https://naifmalharbi.github.io/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="Naif Alharbi, AI Engineer and Forward Deployed Engineer (FDE): computer vision, Arabic NLP and generative AI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;700;800&family=Caveat:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b171c);--ink:light-dark(#071c26,#eef6f5);--soft:light-dark(#465a63,#a8bbc0);--line:light-dark(#d3dcde,#263a42);--night:#071c26;--hot:#ff5a36;--hotink:light-dark(#c8320f,#ff8163);--sun:#ffc93c;--pad:max(5vw,20px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Alexandria,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+html[lang=en] span[lang=ar],html[lang=ar] span[lang=en]{display:none}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}ol,ul{list-style:none}
+h2{font-size:clamp(30px,4.4vw,52px);line-height:1.12;font-weight:700;text-wrap:balance}
+h3{font-size:clamp(28px,3.4vw,42px);line-height:1.15;font-weight:700}
+a{color:inherit;text-underline-offset:5px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:start}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(56px,8vw,112px) var(--pad)}
+.in{max-width:1240px;margin-inline:auto}
+.lead{font-size:clamp(17px,1.5vw,20px);line-height:1.65;max-width:62ch}
+.night{background:var(--night);color:#fff}
+
+header{position:sticky;top:0;z-index:9;background:var(--sun);color:var(--night);padding-inline:var(--pad)}
+header .in{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px);min-height:64px}
+header b{font-weight:700;font-size:18px;margin-inline-end:auto;white-space:nowrap}
+header b a{text-decoration:none}
+nav{display:flex;gap:clamp(14px,2.2vw,30px)}
+nav a{text-decoration:none;display:flex;align-items:center;min-height:44px;font-size:15px}
+nav a:hover{text-decoration:underline}
+#lang{border:1.5px solid var(--night);border-radius:99px;min-height:44px;padding:0 18px;font-size:15px;white-space:nowrap}
+#lang:hover{background:var(--night);color:#fff}
+
+.hero{position:relative;min-height:min(860px,calc(100vh - 64px));overflow:hidden;background:linear-gradient(var(--sun),#ffe598);color:var(--night)}
+#city{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:crosshair}
+.hero .in{position:relative;padding:clamp(20px,2.6vw,38px) var(--pad) 372px;max-width:calc(1240px + 2*var(--pad));pointer-events:none}
+.hero :is(a,button){pointer-events:auto}
+.hero .btn:not(.full,:hover){background:#ffd556}
+h1{font-size:clamp(50px,9.4vw,136px);line-height:1;font-weight:800;letter-spacing:-.035em;margin-inline-start:-.04em}
+html[lang=ar] h1{letter-spacing:0;line-height:1.25}html[lang=ar] :is(h2,h3){line-height:1.4}
+.hero .row{display:grid;grid-template-columns:minmax(0,1fr)}
+.hero .lead{font-weight:500;max-width:51ch;margin-top:18px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:99px;text-decoration:none;font-weight:500;border:1.5px solid currentColor}
+.btn.full{background:var(--night);border-color:var(--night);color:#fff}
+.btn:hover{background:var(--hot);border-color:var(--hot);color:var(--night)}
+.rep{position:absolute;left:0;top:0;width:300px;background:var(--night);color:#fff;border-radius:18px;padding:12px 18px 15px;font-size:15px;line-height:1.45;pointer-events:none;will-change:transform}.rep.go2{transition:transform .5s cubic-bezier(.3,.9,.3,1)}
+.rep::after{content:"";position:absolute;width:20px;height:20px;background:inherit;border-radius:4px;transform:rotate(45deg)}.rep[data-s=r]::after{left:-7px;top:calc(var(--tp) - 10px)}.rep[data-s=l]::after{right:-7px;top:calc(var(--tp) - 10px)}.rep[data-s=t]::after{bottom:-7px;left:calc(var(--tp) - 10px)}.rep[data-s=b]::after{top:-7px;left:calc(var(--tp) - 10px)}
+.rep dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:5px 14px}.rep dt{color:#a9c6cc}.rep dd{font-weight:500}
+.rep p{font-size:13px;color:var(--sun);margin-bottom:5px}
+#next{position:absolute;bottom:16px;left:max(20px,min(var(--pad),4vw));min-height:44px;padding:0 20px;border-radius:99px;background:var(--night);color:#fff;font-weight:500;font-size:15px}#next:hover{background:var(--sun);color:var(--night)}
+html[lang=ar] .tower{transform:translateX(-445px)}
+.car{animation:drive 17s linear infinite}@keyframes drive{from{transform:translateX(-260px)}to{transform:translateX(1720px)}}
+
+.work>.in{padding:0 0 clamp(32px,4vw,56px)}
+.work{padding:clamp(20px,3vw,40px) 0 0}.work>.in{padding-inline:var(--pad);max-width:calc(1240px + 2*var(--pad))}
+.proj{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr)}
+.proj:nth-child(even) .poster{order:2}
+.poster{position:relative;overflow:hidden;min-height:clamp(420px,52vw,680px);display:grid;place-items:center}
+.poster svg.fill{position:absolute;inset:0;width:100%;height:100%}
+.txt{padding:clamp(36px,5vw,80px) var(--pad) clamp(44px,5vw,80px) clamp(28px,5vw,80px);display:flex;flex-direction:column;justify-content:center;gap:20px}
+.proj:nth-child(even) .txt{padding-inline:var(--pad) clamp(28px,5vw,80px)}
+.when{font-size:15px;color:var(--soft)}
+.steps{display:flex;flex-wrap:wrap;gap:8px 0;font-size:15px}
+.steps li{display:flex;align-items:center}
+.steps li:not(:last-child)::after{content:"→";color:var(--hotink);padding-inline:10px;font-weight:700}
+html[lang=ar] .steps li:not(:last-child)::after{content:"←"}
+.fig{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 16px}
+.fig b{font-size:clamp(44px,5vw,68px);line-height:1.05;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;direction:ltr;unicode-bidi:isolate}
+.fig span{max-width:30ch;font-size:15px;color:var(--soft)}
+.mine{border-top:1.5px solid var(--line);padding-top:18px}
+.mine b{display:block;font-weight:700}
+.stack{font-size:15px;color:var(--soft)}
+
+.neo{background:#12707f}.phone{position:relative;overflow:hidden;width:min(300px,56%);aspect-ratio:9/17;border:11px solid #071c26;border-radius:40px;transform:rotate(-5deg);justify-self:start;margin-left:19%;box-shadow:16px 18px 0 #0a4b56}.phone::after{content:"";position:absolute;left:50%;bottom:14px;width:50px;height:50px;margin-left:-25px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 6px #071c26}
+.json{position:absolute;right:5%;bottom:5%;width:min(310px,84%);background:#071c26;color:#fff;border-radius:14px;padding:18px 20px;font-size:14px;line-height:1.7;direction:ltr;text-align:left;box-shadow:0 14px 0 #00000022}
+.json i{font-style:normal;color:#ffc93c}.json small{display:block;font-size:13px;color:#b9cdd2;margin-bottom:4px}
+.gaia{background:#bfe3d5;color:#071c26}.gaia .w{width:min(440px,86%);display:grid;gap:14px;padding:34px 0;font-size:15px}.gaia .w>svg{width:100%;height:auto;display:block}
+.gaia .one{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center}.gaia .one svg{width:100%;display:block}.gaia .one b{font-size:clamp(17px,1.7vw,23px);line-height:1.3;font-weight:700}
+.bars{display:grid;gap:8px;font-size:14px}
+.bars div{display:grid;grid-template-columns:92px minmax(0,1fr) 62px;gap:14px;align-items:center}
+.bars u{display:block;height:20px;background:#ffffff8c;text-decoration:none;border-radius:99px;overflow:hidden}.bars u i{display:block;height:100%;background:#5d9b8e;border-radius:99px}.bars .a i{background:var(--hot)}
+.bars b{font-variant-numeric:tabular-nums}
+.ar{background:#2438a8;color:#fff}.ar{container-type:inline-size}.ar .w{direction:rtl;display:grid;gap:clamp(22px,3vw,36px);width:88%;padding:40px 0}
+.ar p{font-size:clamp(38px,8.6cqi,84px);line-height:1.7;font-weight:400;color:#b9c5ff}
+.ar p s{text-decoration:underline wavy #ff8163 3px;text-underline-offset:.3em;text-decoration-skip-ink:none}
+.ar ul{display:flex;flex-wrap:wrap;gap:18px 3.4cqi}
+.ar li{font-size:clamp(50px,8.6cqi,84px);font-weight:700;line-height:1.35}
+.ar li small{display:table;font-size:14px;font-weight:500;line-height:1;background:#fff;color:#2438a8;padding:9px 14px;border-radius:99px}
+.ar em{font-style:normal;color:#ffb3a1}
+.lips{background:#e9bf9c}.lips .big{position:absolute;inset:0;width:100%;height:100%}
+.reel{position:absolute;inset-inline:0;bottom:0;background:#071c26;display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;padding:12px;direction:ltr}
+.reel svg{width:100%;background:#e9bf9c;aspect-ratio:1;opacity:.72;border-radius:2px;display:block}.reel svg.on{opacity:1;outline:2px solid #fff}
+.exam{background:var(--hot)}
+.paper{background:#fff;color:#152028;width:min(430px,78%);padding:clamp(22px,3vw,38px);transform:rotate(-3deg);box-shadow:14px 16px 0 #a82a0e55;direction:ltr;text-align:left;font-size:15px;position:relative}
+.paper .bx{position:relative;border:2px solid #2438a8;padding:12px 12px 10px;margin-top:28px}
+.paper .bx.h{border:2px dashed #c8320f;font:700 clamp(27px,3vw,34px)/1.1 Caveat,cursive;color:#1b3fa0;margin-top:26px}
+.paper .bx::before{content:attr(data-l);position:absolute;bottom:100%;left:-2px;background:#2438a8;color:#fff;font:500 13px/1 Alexandria,sans-serif;padding:4px 8px}
+.paper .bx.h::before{background:#c8320f}
+.paper .m{position:absolute;right:10px;top:50%;width:38px;transform:translateY(-55%)}
+.paper .sc{position:absolute;right:20px;top:12px;font:700 40px/1 Caveat,cursive;color:#c8320f}
+
+.trip .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px clamp(28px,5vw,80px)}
+.trip .hd{grid-column:1/-1;display:grid;gap:16px}
+.gl{position:sticky;top:90px;align-self:start}
+#globe{width:100%;aspect-ratio:1;display:block;touch-action:pan-y;cursor:grab}
+.stop{display:block;width:100%;padding:22px 0 22px 0;border-top:1.5px solid #ffffff2e}
+.stop:last-child{border-bottom:1.5px solid #ffffff2e}
+.stop b{display:block;font-size:clamp(20px,2vw,25px);line-height:1.3;font-weight:700}
+.stop .p{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:15px;color:#a9c6cc;margin-bottom:4px}
+.stop .d{display:block;margin-top:8px;color:#d6e6e8;max-width:58ch}
+.stop[aria-pressed=true] .p,.stop[aria-pressed=true] b{color:#ff8e73}
+
+.uni{background:var(--hot);color:#071c26}
+.uni .top{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px 60px;align-items:end}
+.gpa{font-size:clamp(96px,18vw,250px);line-height:.86;font-weight:800;letter-spacing:-.06em;direction:ltr;text-align:start}
+html[lang=ar] .gpa{text-align:right}
+.gpa small{font-size:.2em;letter-spacing:-.02em;font-weight:500;margin-inline-start:.2em}
+.tl{margin-top:clamp(36px,5vw,64px);display:grid;gap:9px}
+.tl div{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:18px;align-items:center;font-size:15px;line-height:1.35}
+.tl u{display:block;position:relative;height:26px;text-decoration:none;background:linear-gradient(#071c2638,#071c2638) center/100% 1.5px no-repeat}
+.tl u i{position:absolute;inset-block:0;background:#071c26;min-width:7px}.tl .now i{background:#fff}
+.tl .yr u{height:20px;background:none}.tl .yr u span{position:absolute;margin-inline-start:-1.15em;font-size:14px;font-weight:500}
+.cert{margin-top:clamp(36px,5vw,60px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 28px;border-top:2px solid #071c26;padding-top:22px;font-size:15px}
+.cert b{display:block;font-size:17px;line-height:1.4}
+
+.groups{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 34px;margin-top:clamp(30px,4vw,52px)}
+.groups h3{font-size:20px;padding-bottom:12px;border-bottom:3px solid var(--hot)}
+.groups li{padding:11px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.groups li b{font-weight:500;display:block}.groups li small{font-size:14px;color:var(--soft)}
+
+.end{padding-bottom:0;overflow:hidden;background:linear-gradient(var(--sun) 30%,#ffe598);color:var(--night)}
+.end .in{display:grid;gap:26px;position:relative;z-index:1}
+.mail{font-size:clamp(20px,4.7vw,62px);font-weight:700;line-height:1.2;letter-spacing:-.03em;direction:ltr;display:inline-block;text-decoration-thickness:3px;text-decoration-color:var(--hot);overflow-wrap:anywhere}
+.mail:hover{color:#8a2408}
+#fixed{display:block;overflow:visible;width:100%;height:clamp(260px,35vw,560px);margin-top:10px}
+.end>.full{margin-inline:calc(-1*var(--pad))}
+.end small{font-size:15px}.tel{font-size:clamp(21px,2.4vw,32px);font-weight:600;direction:ltr;display:inline-block;text-decoration-thickness:2px;text-decoration-color:var(--hot)}
+
+@media(max-width:900px){
+ .hero .row,.proj,.trip .in,.uni .top{grid-template-columns:minmax(0,1fr)}
+ .proj:nth-child(even) .poster{order:0}
+ .txt,.proj:nth-child(even) .txt{padding-inline:var(--pad)}
+ .poster{min-height:min(118vw,560px)}.json{bottom:auto;top:20px}.phone{width:min(230px,56%);margin-left:22%}.hero{min-height:max(660px,calc(100vh - 96px));min-height:max(660px,calc(100svh - 96px))}.hero .in{padding-bottom:18px}.rep{width:252px;font-size:14px;padding:10px 15px 12px}.rep dl{gap:3px 10px}#next{bottom:8px;left:50%;transform:translateX(-50%)}
+ .gl{position:static;max-width:520px;width:100%;margin-inline:auto}
+ .groups,.cert{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+ header .in{flex-wrap:wrap;gap:0 14px;padding-top:8px}
+ nav{order:3;width:100%;justify-content:space-between;gap:8px}nav a{font-size:14px}
+ html{scroll-padding-top:96px}
+ .tl div{grid-template-columns:minmax(0,1fr);gap:3px}.tl .yr>span{display:none}
+}
+@media(max-width:900px){.tower,html[lang=ar] .tower{transform:translate(330px,363px) scale(.45)}}
+@media(max-width:520px){.hero .go{gap:6px}.hero .btn{padding:0 10px;font-size:13.5px;min-height:44px;white-space:nowrap}.groups{grid-template-columns:minmax(0,1fr)}.reel{grid-template-columns:repeat(10,minmax(0,1fr))}.bars div{grid-template-columns:74px minmax(0,1fr) 54px}}
+@media(min-width:1450px){.hero .tower{transform:translate(258px,185px) scale(.72)}html[lang=ar] .hero .tower{transform:translate(-131px,185px) scale(.72)}.hero .p1{transform:translate(112px,197px) scale(.7)}}
+html[lang=ar] .hero .p2{transform:translate(420px,191px) scale(.71)}@media(min-width:901px){html[lang=ar] .hero .lead{max-width:36em;margin-top:36px}}
+@media(min-width:901px) and (max-height:780px){.hero{min-height:max(520px,calc(100vh - 64px))}.hero .in{padding-top:14px;padding-bottom:0}h1{font-size:clamp(48px,5vw,76px)}html[lang=ar] h1{line-height:1.22}.hero .lead{font-size:16px;line-height:1.5;margin-top:7px;max-width:58ch}html[lang=ar] .hero .lead{margin-top:23px;max-width:36em}.go{margin-top:10px;gap:8px}.hero .btn{min-height:40px;padding:0 16px;font-size:15px}.hero .tower{transform:translate(258px,185px) scale(.72)}html[lang=ar] .hero .tower{transform:translate(-131px,185px) scale(.72)}.hero .p1{transform:translate(112px,197px) scale(.7)}.hero .p2,html[lang=ar] .hero .p2{transform:translate(565px,257px) scale(.61)}.rep{width:286px;font-size:14.5px;padding:10px 16px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.car{animation:none;transform:translateX(560px)}}
+</style>
+</head>
+<body>
+<header><div class="in">
+ <b><a href="#top"><span lang="en">Naif Alharbi</span><span lang="ar">نايف الحربي</span></a></b>
+ <nav>
+  <a href="#work"><span lang="en">Projects</span><span lang="ar">المشاريع</span></a>
+  <a href="#journey"><span lang="en">Journey</span><span lang="ar">الرحلة</span></a>
+  <a href="#university"><span lang="en">University</span><span lang="ar">الجامعة</span></a>
+  <a href="#skills"><span lang="en">Skills</span><span lang="ar">المهارات</span></a>
+  <a href="#contact"><span lang="en">Contact</span><span lang="ar">تواصل</span></a>
+ </nav>
+ <button id="lang" type="button"><span lang="en">العربية</span><span lang="ar">English</span></button>
+</div></header>
+
+<main id="top">
+<section class="hero">
+ <svg id="city" role="img" aria-label="Drawing of the clock tower and hills of Makkah, with a damaged sign, a pothole, an overflowing bin, a broken streetlight and a water leak. A camera frame moves between them."></svg>
+ <div class="in">
+  <div class="row">
+   <div>
+    <h1><span lang="en">Naif Alharbi</span><span lang="ar">نايف الحربي</span></h1>
+    <p class="lead"><span lang="en">AI Engineer and Forward Deployed Engineer (FDE), based in Riyadh. I build systems that read images, understand Arabic and work with language models.</span><span lang="ar">مهندس ذكاء اصطناعي ومهندس نشر ميداني (FDE)، في الرياض. أبني أنظمة تفهم الصور واللغة العربية، وتعمل مع النماذج اللغوية.</span></p>
+    <div class="go">
+     <a class="btn full" href="#work"><span lang="en">See the projects</span><span lang="ar">شاهد المشاريع</span></a>
+     <a class="btn" href="Naif_Alharbi_CV.pdf" target="_blank" rel="noopener">CV</a>
+     <a class="btn" href="https://github.com/NaifMAlharbi">GitHub</a>
+     <a class="btn" href="https://www.linkedin.com/in/naif-muteb-alharbi">LinkedIn</a>
+    </div>
+   </div>
+  </div>
+ </div>
+ <div class="rep" id="note"><p><span lang="en">NeoBalady+ report, example</span><span lang="ar">بلاغ من NeoBalady+‎، مثال</span></p><dl id="rep"></dl></div>
+ <button id="next" type="button"><span lang="en">Next problem</span><span lang="ar">المشكلة التالية</span></button>
+</section>
+
+<section class="work" id="work">
+ <div class="in"><h2><span lang="en">Five projects in vision, language and search</span><span lang="ar">خمسة مشاريع في الرؤية واللغة والبحث</span></h2></div>
+ <div id="projs"></div>
+</section>
+
+<section class="band night trip" id="journey">
+ <div class="in">
+  <div class="hd"><h2><span lang="en">Makkah, Riyadh, Hong Kong, Oxford</span><span lang="ar">مكة، الرياض، هونغ كونغ، أوكسفورد</span></h2>
+  <p class="lead"><span lang="en">Where I studied and trained. Choose a stop to turn the globe.</span><span lang="ar">الأماكن التي درست وتدربت فيها. اختر محطة لتدور الكرة إليها.</span></p></div>
+  <div class="gl"><canvas id="globe" role="img" aria-label="Globe with a route through Makkah, Riyadh, Hong Kong, Oxford and back to Riyadh"></canvas></div>
+  <div id="stops"></div>
+ </div>
+</section>
+
+<section class="band uni" id="university">
+ <div class="in">
+  <div class="top">
+   <p class="gpa">3.85<small>/ 4.00</small></p>
+   <div><h2><span lang="en">B.Sc. in Artificial Intelligence, First Class Honors</span><span lang="ar">بكالوريوس الذكاء الاصطناعي، مرتبة الشرف الأولى</span></h2>
+   <p class="lead" style="margin-top:14px"><span lang="en">Umm Al-Qura University, Makkah, 2022 to 2026. I took on projects, an internship and two programs abroad alongside the degree and right after it.</span><span lang="ar">جامعة أم القرى، مكة المكرمة، من 2022 إلى 2026. جمعت مع الدراسة وبعدها مباشرة مشاريع وتدريبًا وبرنامجين خارج المملكة.</span></p></div>
+  </div>
+  <div class="tl" id="tl"></div>
+  <div class="cert" id="cert"></div>
+ </div>
+</section>
+
+<section class="band" id="skills">
+ <div class="in">
+  <h2><span lang="en">Skills, and where I used each one</span><span lang="ar">المهارات، وأين استخدمت كل واحدة</span></h2>
+  <div class="groups" id="groups"></div>
+ </div>
+</section>
+
+<section class="band end" id="contact">
+ <div class="in">
+  <h2><span lang="en">Get in touch</span><span lang="ar">تواصل معي</span></h2>
+  <div><a class="mail" href="mailto:NaifMutebAlharbi@gmail.com">NaifMutebAlharbi@gmail.com</a></div>
+  <div><a class="tel" href="tel:+966558004145">+966 55 800 4145</a></div>
+  <div class="go" style="margin:0"><a class="btn full" href="Naif_Alharbi_CV.pdf" target="_blank" rel="noopener">CV</a><a class="btn" href="https://www.linkedin.com/in/naif-muteb-alharbi">LinkedIn</a><a class="btn" href="https://github.com/NaifMAlharbi">GitHub</a></div>
+  <small><span lang="en">The same street, after the repairs.</span><span lang="ar">الشارع نفسه بعد الإصلاح.</span></small>
+ </div>
+ <div class="full"><svg id="fixed" viewBox="0 226 1600 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg></div>
+</section>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s),root=document.documentElement,calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const t=(e,a)=>`<span lang="en">${e}</span><span lang="ar">${a.replace(/NeoBalady\+/g,"NeoBalady+\u200e")}</span>`;
+const isAr=()=>root.lang==='ar';
+const rng=s=>()=>{s=s+0x6D2B79F5|0;let r=Math.imul(s^s>>>15,1|s);r=r+Math.imul(r^r>>>7,61|r)^r;return((r^r>>>14)>>>0)/4294967296};
+const fit=(c)=>{const d=Math.min(2,devicePixelRatio||1),w=c.clientWidth,h=c.clientHeight;c.width=w*d;c.height=h*d;const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);return[x,w,h]};
+const watch=(el,fn)=>{let on=false,raf=0;const loop=n=>{fn(n);raf=on&&!calm?requestAnimationFrame(loop):0};new IntersectionObserver(e=>{on=e[0].isIntersecting;if(on&&!raf)raf=requestAnimationFrame(loop)}).observe(el)};
+
+/* ---------- posters ---------- */
+const street=`<div class="phone"><svg class="fill" viewBox="0 0 640 640" preserveAspectRatio="xMinYMid slice" aria-hidden="true">
+<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc93c"/><stop offset="1" stop-color="#ffe08a"/></linearGradient><linearGradient id="rd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#56616a"/><stop offset="1" stop-color="#363f47"/></linearGradient></defs>
+<rect width="640" height="640" fill="url(#sk)"/><circle cx="470" cy="118" r="54" fill="#fff3c9"/>
+<path d="M0 312V206l58-46 62 40 78-84 70 72 62-44 74 66 82-96 78 78 76-50v176z" fill="#f3ae2c"/>
+<path d="M0 312V236h110v-52h90v52h40v76zM420 312v-96h86v-44h134v140z" fill="#d98a1c"/>
+<g fill="#f7bf4c"><path d="M22 254h16v22H22zM54 254h16v22H54zM124 204h14v20h-14zM150 204h14v20h-14zM124 240h14v20h-14zM150 240h14v20h-14zM530 194h16v22h-16zM562 194h16v22h-16zM594 194h16v22h-16zM530 236h16v22h-16zM562 236h16v22h-16zM594 236h16v22h-16z"/></g>
+<path d="M0 306h640v40H0z" fill="#e8d3a4"/><path d="M0 338h640v302H0z" fill="url(#rd)"/><path d="M0 334h640v9H0z" fill="#fff6dc"/>
+<path d="M300 356h44l8 34h-60zM284 420h76l14 58h-104zM258 512h128l22 128H236z" fill="#fff" opacity=".85"/>
+<g><path d="M78 330c4-60 2-110-6-150l12-2c10 44 14 92 10 152z" fill="#7a4d1c"/><path d="M78 180c-30-26-62-22-80 2 26-8 48-6 70 8-34-4-58 12-62 42 20-22 40-32 66-36-14 18-16 40-6 60 4-24 10-42 20-56 14 14 22 34 22 58 14-24 10-48-8-64 26 2 44 14 58 34 2-30-18-48-50-50 18-10 36-10 58-2-16-26-52-28-88 4z" fill="#2f7d4f"/><path d="M78 180c-30-26-62-22-80 2 26-8 48-6 70 8z" fill="#256640"/></g>
+<g stroke="#2b333a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M70 418l-22-8-14 10M116 388l-10-20 8-12M208 384l20-16 18 2M262 424l22 6 12-8M150 462l-6 20 10 14"/></g>
+<path d="M66 422l18-22 34-14 38 4 30-10 34 12 26 6 20 22-14 22-30 8-24 14-40-4-34 8-28-16-24-4z" fill="#8b979f"/>
+<path d="M76 426l16-20 30-12 36 4 28-8 32 12 24 6 14 18-12 16-28 6-24 12-36-4-32 6-26-14-18-4z" fill="#1a2025"/>
+<path d="M92 438l22-14 40-4 36-8 34 10 24 6-6 12-28 6-24 12-36-4-32 6-26-14z" fill="#2f4a5a"/><path d="M126 440l34-8 40 0" stroke="#ffe08a" stroke-width="4" stroke-linecap="round" fill="none" opacity=".8"/>
+<g fill="#8b979f"><circle cx="60" cy="446" r="4"/><circle cx="272" cy="452" r="5"/><circle cx="244" cy="470" r="3"/><circle cx="96" cy="470" r="4"/></g>
+<g fill="none" stroke="#ff5a36" stroke-width="7"><path d="M22 396v-40h40M264 356h40v40M304 458v40h-40M62 498H22v-40"/></g></svg></div>
+<div class="json"><small>${t('Model output, example','مثال على مخرج النموذج')}</small><i>main_category</i>: Roads<br><i>sub_category</i>: Pothole<br><i>description</i>: Pothole in the lane beside the road marking</div>`;
+const wave=(x,y,w,h,pk)=>{let d='';for(let i=0;i<=40;i++){const u=i/40,v=pk.reduce((q,[c,z,k])=>q+k*Math.exp(-((u-c)**2)/(2*z*z)),.08);d+=(i?'L':'M')+(x+u*w).toFixed(1)+' '+(y+h-h*Math.min(1,v)).toFixed(1)}return d+'V'+(y+h)+'H'+x+'z'};
+const Q=[[.24,.07,.55],[.52,.09,.9],[.8,.05,.4]],twin=e=>Q.map(([c,z,k],i)=>[c+(i-1)*.006*e,z,k+.03*e]);
+const gaia=(()=>{const card=(x,y,pk,m)=>`<rect x="${x}" y="${y}" width="140" height="78" rx="12" fill="#fff"/><path d="${wave(x+12,y+12,116,56,pk)}" fill="${m?'#ff5a36':'#c3d3d2'}"/>${m?`<circle cx="${x+136}" cy="${y+6}" r="15" fill="#071c26"/><path d="M${x+129} ${y+6}l5 6 9-11" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`:''}`;
+ const row=(y,cards,off)=>`<g${off?' opacity=".42"':''}><rect x="0" y="${y}" width="480" height="106" rx="20" fill="${off?'#8fbfb4':'#6fb3a5'}"/>${cards.map((c,i)=>card(14+i*156,y+14,c[0],c[1])).join('')}</g>${off?`<path d="M18 ${y+53}H462" stroke="#071c26" stroke-width="5" stroke-linecap="round"/>`:''}`;
+ return`<div class="w"><div class="one"><svg viewBox="0 0 250 104" aria-hidden="true"><rect width="250" height="104" rx="18" fill="#071c26"/><path d="${wave(18,16,214,74,Q)}" fill="#ffc93c"/></svg><b>${t('Which ones look like this?','أي الأطياف تشبه هذا؟')}</b></div>
+<svg viewBox="0 0 480 474" aria-hidden="true">${row(0,[[[[.12,.05,.9],[.3,.05,.6]],0],[[[.1,.05,.7],[.28,.06,.9]],0],[[[.15,.06,.95],[.36,.04,.5]],0]],1)}${row(122,[[twin(1),1],[[[.3,.1,.8],[.7,.12,.6]],0],[twin(-1),1]])}${row(244,[[[[.4,.05,.9],[.62,.05,.9]],0],[twin(2),1],[[[.5,.2,.8]],0]])}${row(366,[[[[.85,.05,.9],[.65,.05,.5]],0],[[[.9,.05,.8],[.7,.07,.8]],0],[[[.82,.04,.95],[.6,.04,.4]],0]],1)}</svg>
+<p>${t('Groups that are too different are crossed out without opening them.','المجموعات المختلفة تُشطب كاملة دون فتحها.')}</p>
+<div class="bars"><div><span>${t('Before','قبل')}</span><u><i style="width:87.8%"></i></u><b>87.8%</b></div><div class="a"><span>${t('After','بعد')}</span><u><i style="width:40%"></i></u><b>40.0%</b></div><span>${t('Share of data that needs a full check','نسبة البيانات التي تحتاج فحصًا كاملًا')}</span></div></div>`})();
+const arabic=`<div class="w" lang="ar"><p>ذهبت <s>الى</s> <s>المدرسه</s></p><ul><li>ذهبت<small>فعل</small></li><li><em>إ</em>لى<small>حرف جر</small></li><li>المدرس<em>ة</em><small>اسم</small></li></ul></div>`;
+const lips=`<svg class="big" viewBox="-170 -150 340 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg><div class="reel" aria-hidden="true"></div>`;
+const tick='<svg class="m" viewBox="0 0 40 40"><path d="M5 22c5 3 8 8 10 13C20 22 27 12 37 4" fill="none" stroke="#c8320f" stroke-width="5" stroke-linecap="round"/></svg>',cross='<svg class="m" viewBox="0 0 40 40"><path d="M6 7c10 8 19 17 28 27M33 6C24 14 14 25 7 35" fill="none" stroke="#c8320f" stroke-width="5" stroke-linecap="round"/></svg>';
+const exam=`<div class="paper"><span class="sc">1/2</span><b>English quiz, sample</b><div class="bx" data-l="printed">1. What do plants need to grow?</div><div class="bx h" data-l="handwritten">Water and light${tick}</div><div class="bx" data-l="printed">2. Who wrote Hamlet?</div><div class="bx h" data-l="handwritten">Charles Dickens${cross}</div></div>`;
+
+const P=[
+{c:'neo',art:street,n:t('NeoBalady+','NeoBalady+'),w:t('Graduation project in Makkah, Sep 2025 to Jun 2026','مشروع التخرج في مكة المكرمة، سبتمبر 2025 إلى يونيو 2026'),
+ d:t('Reporting a problem in the street usually means filling in forms. NeoBalady+ takes a photo, a voice note or a text and handles the report automatically.','الإبلاغ عن مشكلة في الشارع يحتاج عادةً تعبئة نماذج. NeoBalady+ يستقبل صورة أو رسالة صوتية أو نصًا، ويعالج البلاغ آليًا.'),
+ s:[['Photo','صورة'],['Qwen2-VL','Qwen2-VL'],['Category and description','تصنيف ووصف'],['Rest of the system','بقية النظام']],
+ f:'76%',ft:t('accuracy on the main report categories','دقة في التصنيفات الرئيسية للبلاغات'),
+ m:t('I built the image stage. It reads the photo, picks the main category and sub-category, and writes a structured description. My team’s system also detects duplicate reports, predicts resolution time, forecasts hotspots and answers questions with RAG.','بنيت مرحلة الصورة: تقرأ الصورة، وتحدد التصنيف الرئيسي والفرعي، وتكتب وصفًا منظمًا. نظام الفريق يكشف أيضًا البلاغات المكررة، ويتوقع مدة المعالجة ومناطق تكرار البلاغات، ويجيب عن الأسئلة باستخدام RAG.'),k:'PyTorch, Qwen2-VL, RAG, ConvLSTM'},
+{c:'gaia',art:gaia,n:t('Gaia spectral search','البحث في أطياف Gaia'),w:t('Research project at Oxford, Jul to Aug 2026. Mentor: Reem Alghamdi','مشروع بحثي في أوكسفورد، يوليو إلى أغسطس 2026. الإشراف: ريم الغامدي'),
+ d:t('Given one light spectrum, find every similar one. Comparing against all of them is slow, and shortcuts usually miss some. This search skips most of the work and still misses nothing.','نعطي النظام طيفًا واحدًا، فيجد كل الأطياف المشابهة له. المقارنة مع الجميع بطيئة، والطرق المختصرة تفوّت بعض النتائج عادةً. هذا البحث يتجاوز أغلب العمل ولا يفوّت شيئًا.'),
+ s:[['Group the spectra','تقسيم الأطياف'],['Rule out groups safely','استبعاد آمن للمجموعات'],['Filter the rest','تصفية الباقي'],['Exact check','فحص دقيق']],
+ f:'1.0',ft:t('recall on 1 million vectors, with full checks cut from 87.8% to 40.0%','استرجاع كامل (recall) على مليون متجه، مع خفض الفحص الكامل من 87.8% إلى 40.0%'),
+ m:t('Done as the supervised research during the AI Summer School at the University of Oxford.','أُنجز ضمن البحث المُشرف عليه في المدرسة الصيفية للذكاء الاصطناعي بجامعة أوكسفورد.'),mt:t('Where it comes from','بداية المشروع'),k:'Python, NumPy, FAISS'},
+{c:'ar',art:arabic,n:t('Arabic text correction','تصحيح النصوص العربية'),w:t('Team project, Dec 2024 to Feb 2025','مشروع جماعي، ديسمبر 2024 إلى فبراير 2025'),
+ d:t('Arabic spelling and grammar depend on what each word does in the sentence. We tagged every word with its part of speech before the model corrected the text, and the results improved.','الإملاء والنحو في العربية يعتمدان على دور الكلمة في الجملة. أضفنا لكل كلمة نوعها النحوي قبل أن يصحح النموذج النص، فتحسنت النتيجة.'),
+ s:[['Sentence','جملة'],['Stanza tags','وسوم Stanza'],['AraT5v2','AraT5v2'],['Corrected text','نص مصحح']],
+ f:'81.04',ft:t('F0.5 on the QALB-2014 test set, up from 79.85 without the tags. Precision 85.13%','‏F0.5 على اختبار QALB-2014، بعد أن كانت 79.85 دون الوسوم. الدقة (precision) ‏85.13%'),
+ m:t('A fine-tuned AraT5v2 model, compared with a probabilistic baseline and with the same model without tags.','نموذج AraT5v2 مضبوط على المهمة، قارناه بطريقة احتمالية وبالنموذج نفسه دون وسوم.'),mt:t('What we tested','ماذا اختبرنا'),k:'Python, Transformers, AraT5v2, Stanza',l:'https://github.com/SL6I/Arabic-Text-Correction'},
+{c:'lips',art:lips,n:t('Arabic emergency lip reading','قراءة الشفاه للطوارئ بالعربية'),w:t('SHARES, team project, Dec 2024 to Feb 2025','‏SHARES، مشروع جماعي، ديسمبر 2024 إلى فبراير 2025'),
+ d:t('Sometimes a person in danger can’t speak. SHARES watches the lips on video, with no sound, and recognises ten Arabic emergency words such as “ambulance”.','أحيانًا لا يستطيع الشخص في الخطر أن يتكلم. يراقب SHARES حركة الشفاه في الفيديو دون صوت، ويتعرف على عشر كلمات طوارئ عربية مثل «إسعاف».'),
+ s:[['Video clip','مقطع فيديو'],['20 frames','20 إطارًا'],['R(2+1)D network','شبكة R(2+1)D'],['Word','كلمة']],
+ f:'76%',ft:t('test accuracy across ten words','دقة على بيانات الاختبار لعشر كلمات'),
+ m:t('330 videos that we recorded ourselves: 10 words, 11 speakers, 3 takes each.','330 فيديو سجلناها بأنفسنا: 10 كلمات، و11 متحدثًا، و3 مرات لكل كلمة.'),mt:t('The dataset','البيانات'),k:'Python, PyTorch, OpenCV, R(2+1)D',l:'https://github.com/NaifMAlharbi/SHARES'},
+{c:'exam',art:exam,n:'SmartGrader',w:t('Hong Kong, Jul to Aug 2025','هونغ كونغ، يوليو إلى أغسطس 2025'),
+ d:t('Takes a photo of a handwritten exam, reads the questions and answers, and returns a grade with feedback.','يأخذ صورة اختبار مكتوب بخط اليد، ويقرأ الأسئلة والإجابات، ثم يعطي درجة مع ملاحظات.'),
+ s:[['YOLO finds the text','YOLO يحدد النص'],['EasyOCR and TrOCR read it','EasyOCR وTrOCR يقرآنه'],['GPT-4 Turbo grades','GPT-4 Turbo يصحح']],
+ f:'4',ft:t('models working together in one prototype','نماذج تعمل معًا في نموذج أولي واحد'),
+ m:t('Built during the AI exchange program at The Education University of Hong Kong, with a Gradio interface.','بُني خلال برنامج تبادل الذكاء الاصطناعي في The Education University of Hong Kong، مع واجهة Gradio.'),mt:t('Where it was built','أين بُني'),k:'Python, YOLO, EasyOCR, TrOCR, GPT-4 Turbo, Gradio'}];
+$('#projs').innerHTML=P.map(p=>`<article class="proj"><figure class="poster ${p.c}">${p.art}</figure><div class="txt"><p class="when">${p.w}</p><h3>${p.n}</h3><p>${p.d}</p><ol class="steps">${p.s.map(s=>`<li>${t(...s)}</li>`).join('')}</ol><p class="fig"><b>${p.f}</b><span>${p.ft}</span></p><p class="mine"><b>${p.mt||t('My part','دوري')}</b>${p.m}</p><p class="stack">${p.k}${p.l?`<br><a href="${p.l}">${t('Code on GitHub','الكود على GitHub')}</a>`:''}</p></div></article>`).join('');
+
+/* lips */
+const mouth=(o,w)=>{const W=128*w,u=o*20,d=o*58,p=v=>v.toFixed(1);return`<path d="M${p(-W)} 1C${p(-W*.7)} ${p(-8-u*.8)} ${p(-W*.36)} ${p(-18-u)} ${p(-W*.14)} ${p(-17.5-u)}Q0 ${p(-14-u)} ${p(W*.14)} ${p(-17.5-u)}C${p(W*.36)} ${p(-18-u)} ${p(W*.7)} ${p(-8-u*.8)} ${p(W)} 1Q0 ${p(10+o*30)} ${p(-W)} 1z" fill="#9c6250"/>
+<path d="M${p(-W)} 1C${p(-W*.68)} ${p(18+d*.92)} ${p(-W*.36)} ${p(28+d)} 0 ${p(28+d)}S${p(W*.68)} ${p(18+d*.92)} ${p(W)} 1Q0 ${p(-4+o*20)} ${p(-W)} 1z" fill="#b27863"/>
+<path d="M${p(-W*.93)} 1.5Q${p(-W*.4)} ${p(-3-o*30)} 0 ${p(-1-o*32)}Q${p(W*.4)} ${p(-3-o*30)} ${p(W*.93)} 1.5Q0 ${p(6+o*122)} ${p(-W*.93)} 1.5z" fill="#3b1713"/>${o>.2?`<path d="M${p(-W*.52)} ${p(-o*13)}Q0 ${p(-5-o*30)} ${p(W*.52)} ${p(-o*13)}Q0 ${p(o*8-3)} ${p(-W*.52)} ${p(-o*13)}z" fill="#f7efe2"/><ellipse cy="${p(o*46)}" rx="${p(W*.34)}" ry="${p(o*13)}" fill="#b0675a"/>`:''}`};
+const shape=i=>{const a=i/20*Math.PI*2;return[Math.max(0,Math.sin(a)*.75+Math.sin(a*2+1)*.32),1-.2*Math.max(0,Math.sin(a*1.5+.6))]};
+const reel=$('.reel'),big=$('.big');reel.innerHTML=Array.from({length:20},(_,i)=>`<svg viewBox="-140 -122 280 280">${mouth(...shape(i))}</svg>`).join('');
+let last=-1;const speak=n=>{const f=calm?6:n/90%20,i=f|0;big.innerHTML=mouth(...shape(f));if(i!==last){reel.children[last]?.classList.remove('on');reel.children[i].classList.add('on');last=i}};
+speak(540);watch($('.lips'),speak);
+
+/* ---------- city street ---------- */
+const palm=(x,s)=>`<g transform="translate(${x-78*s} ${656-330*s}) scale(${s})"><path d="M78 330c4-60 2-110-6-150l12-2c10 44 14 92 10 152z" fill="#7a4d1c"/><path d="M78 180c-30-26-62-22-80 2 26-8 48-6 70 8-34-4-58 12-62 42 20-22 40-32 66-36-14 18-16 40-6 60 4-24 10-42 20-56 14 14 22 34 22 58 14-24 10-48-8-64 26 2 44 14 58 34 2-30-18-48-50-50 18-10 36-10 58-2-16-26-52-28-88 4z" fill="#2f7d4f"/><path d="M78 180c-30-26-62-22-80 2 26-8 48-6 70 8zM78 180c36-32 72-30 88-4-22-8-40-8-58 2z" fill="#256640"/></g>`;
+const win=(x,y,c,n,w=20,h=28,g=18)=>Array.from({length:c*n},(_,i)=>`<path d="M${x+i%c*(w+g)} ${y+(i/c|0)*(h+20)}h${w}v${h}h-${w}z"/>`).join('');
+const rawshan=(x,y)=>`<g transform="translate(${x} ${y})"><path d="M-4 0q31-20 62 0v6H-4z" fill="#5f310a"/><path d="M0 6h54v54H0z" fill="#8a4d17"/><path d="M-3 60h60l-12 14H9z" fill="#5f310a"/><path d="M5 12h13v20H5zM21 12h13v20H21zM37 12h13v20H37z" fill="#ffd98a"/><path d="M5 37h44M5 44h44M5 51h44M13 34v22M23 34v22M33 34v22M43 34v22" stroke="#c07a30" stroke-width="2.5"/></g>`;
+const hill=(()=>{const g=rng(23),top=x=>{const p=[[0,470],[90,452],[210,520],[330,560],[470,540],[560,500],[660,540],[800,566],[930,540],[1090,470],[1180,430],[1290,452],[1400,400],[1500,440],[1600,410]];let i=0;while(i<p.length-2&&x>p[i+1][0])i++;const f=(x-p[i][0])/(p[i+1][0]-p[i][0]);return p[i][1]+(p[i+1][1]-p[i][1])*f},H=[];for(let k=0;k<74;k++){const x=20+g()*1540,w=26+g()*22,h=24+g()*20,y=top(x+w/2)+22+g()*110;if(y<640)H.push([x,y,w,h,['#ffe3a6','#fbd58c','#f7c874'][g()*3|0]])}return H.sort((a,b)=>a[1]-b[1]).map(([x,y,w,h,c])=>`<path d="M${x.toFixed(0)} ${y.toFixed(0)}h${w.toFixed(0)}v${h.toFixed(0)}h-${w.toFixed(0)}z" fill="${c}"/><path d="M${(x+w*.72).toFixed(0)} ${y.toFixed(0)}h${(w*.28).toFixed(0)}v${h.toFixed(0)}h-${(w*.28).toFixed(0)}z" fill="#e0a040"/><path d="M${(x+5).toFixed(0)} ${(y+7).toFixed(0)}h6v8h-6zM${(x+w*.42).toFixed(0)} ${(y+7).toFixed(0)}h6v8h-6z" fill="#b9771f"/>`).join('')})();
+const wing=(x,y,w)=>`<path d="M${x} 660V${y}h${w}V660z" fill="#f0a92f"/><path d="M${x+w*.62} 660V${y}h${w*.38}V660z" fill="#dd9220"/><path d="M${x-3} ${y}h${w+6}v-8h-${w+6}z" fill="#c67c17"/><path d="M${x+w*.2} ${y-8}v-14h${w*.6}v14z" fill="#e59a1f"/><path d="M${x+w*.5} ${y-22}v-16" stroke="#c67c17" stroke-width="4"/><path d="${Array.from({length:Math.floor((650-y)/20)},(_,i)=>`M${x+6} ${y+14+i*20}h${w-12}`).join('')}" stroke="#fbc95e" stroke-width="5" stroke-dasharray="6 5"/>`;
+const clock=`<g class="tower"><g transform="translate(1010 0)">${wing(-142,482,44)}${wing(98,482,44)}${wing(-94,430,40)}${wing(54,430,40)}<path d="M-46 660V372h92v288z" fill="#f4b03a"/><path d="M14 660V372h32v288z" fill="#df9523"/><path d="${Array.from({length:13},(_,i)=>`M-38 ${394+i*20}h76`).join('')}" stroke="#fdd06a" stroke-width="5" stroke-dasharray="7 6"/><path d="M-52 380v-84h104v84z" fill="#e9a02a"/><path d="M22 380v-84h30v84z" fill="#d38a1c"/><path d="M-58 384h116v-9H-58zM-58 299h116v-9H-58z" fill="#b96f12"/><circle cy="337" r="34" fill="#b96f12"/><circle cy="337" r="29" fill="#fffaf0"/><path d="M0 337V316M0 337l14 9" stroke="#0f6b4b" stroke-width="5" stroke-linecap="round"/><path d="M0 312v4M0 358v4M-25 337h4M21 337h4" stroke="#0f6b4b" stroke-width="4"/><path d="M-36 290v-20h72v20z" fill="#e9a02a"/><path d="M-24 270q2-22 12-30h24q10 8 12 30z" fill="#d38a1c"/><path d="M-7 240L-3 206h6l4 34z" fill="#b96f12"/><path d="M7 181a12 12 0 1 0 5 17 10 10 0 1 1-5-17z" fill="#8f520a"/></g></g>`;
+const street2=ok=>`<defs><linearGradient id="rd${ok}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b666f"/><stop offset="1" stop-color="#333c44"/></linearGradient></defs>
+<circle cx="1330" cy="250" r="92" fill="#fff3c9"/>
+<path d="M0 660V452l70-34 62 30 84-58 96 66 74-22 92 60 88-46 70 34 104-52 92 40 84-34 98 48 90-88 76 34 84-74 92 52 96-66 104 60 60-28 40 22V660z" fill="#fcca50"/>
+${clock}
+<path d="M0 660V474l54-26 48 12 62 44 70 22 88 40 96-6 74-34 68-28 56 26 70 28 96 18 88-22 92-42 96-52 72-28 66 18 60-8 64-44 58 18 54 26 60-20 48-20V660z" fill="#eda737"/>
+<path d="M54 448l48 12 62 44 70 22-96-6-58-30zM560 498l56 26 70 28-90-8zM1132 426l66 18 60-8-52 40-60 22 6-40zM1322 392l58 18 54 26-70 14-30 34z" fill="#dc9226"/>
+${hill}
+<path d="M0 660V470h316v190zM420 660V524h270v136zM1168 660V478h258v182zM1470 660V430h130v230z" fill="#d9841c"/><path d="M0 470h316v14H0zM420 524h270v14H420zM1168 478h258v14h-258zM1470 430h130v14h-130z" fill="#b96a10"/>
+<g fill="#ffd977">${win(150,502,4,1)}${win(1494,462,3,3)}</g>${rawshan(30,496)}${rawshan(90,496)}${rawshan(446,552)}${rawshan(526,552)}${rawshan(1196,498)}${rawshan(1272,498)}${rawshan(1348,498)}
+<path d="M24 586h110v74H24zM1210 580h170v80h-170z" fill="#7d430a"/><path d="M34 596h40v64H34zM84 596h40v64H84zM1222 592h64v48h-64zM1300 592h68v48h-68z" fill="#ffe598"/>
+<path d="M12 576h134l12 26H0zM1196 568h198l14 28h-226z" fill="#fff"/><path d="M38 576h28l-4 26H34zM92 576h28l8 26h-30zM1229 568h33l-3 28h-37zM1295 568h33l5 28h-38zM1361 568h33l14 28h-37z" fill="#ff5a36"/>
+<path d="M0 652h1600v26H0z" fill="#f4e0b0"/><path d="M0 676h1600v10H0z" fill="#fffaf0"/><path d="M0 686h1600v214H0z" fill="url(#rd${ok})"/><path d="M0 899h1600v900H0z" fill="#333c44"/>
+<path d="${Array.from({length:9},(_,i)=>`M${30+i*184} 776h96l-6 11h-96z`).join('')}" fill="#fff" opacity=".85"/>
+<g class="p1">${palm(372,1.55)}</g><g class="p2">${palm(1448,1.7)}</g>
+${ok?`<path d="M184 656V520" stroke="#263038" stroke-width="10"/><circle cx="184" cy="502" r="39" fill="#fff" stroke="#d6301f" stroke-width="11"/><text x="184" y="515" text-anchor="middle" font-size="36" font-weight="800" fill="#071c26">60</text>`
+:`<g transform="rotate(-17 190 656)"><path d="M190 660V540" stroke="#263038" stroke-width="10"/><circle cx="190" cy="508" r="39" fill="#fff" stroke="#d6301f" stroke-width="11"/><text x="190" y="521" text-anchor="middle" font-size="36" font-weight="800" fill="#071c26">60</text><path d="M160 478l22 20-10 12 26 24" stroke="#071c26" stroke-width="4" fill="none"/></g><path d="M168 660l22-12 24 12z" fill="#b69a5e"/>`}
+${ok?'':'<path d="M642 662c-6-28 12-40 26-40 18 0 28 16 24 40z" fill="#1d2b33"/><path d="M660 622l8-10 8 10z" fill="#1d2b33"/><path d="M702 574c-6-34 22-48 40-32 8-24 46-20 48 6 24-8 38 10 26 30z" fill="#1d2b33"/><path d="M738 572c-2-26 34-28 40-4z" fill="#fff"/><path d="M826 660l14-8 8 8zM620 660l10-10 8 10z" fill="#fff"/>'}
+<path d="M692 572h128l-10 82H702z" fill="#2b5a68"/><path d="M756 572h64l-10 82h-54z" fill="#214854"/><path d="M686 562h140v15H686z" fill="#3d7686"/><circle cx="716" cy="656" r="10" fill="#071c26"/><circle cx="796" cy="656" r="10" fill="#071c26"/>${ok?'<path d="M690 562c10-18 122-18 132 0z" fill="#3d7686"/>':''}
+${ok?'<path d="M900 656V452q0-24 26-24h34" stroke="#263038" stroke-width="11" fill="none"/><path d="M944 422h52l8 16h-60z" fill="#263038"/><path d="M950 438h50l-6 9h-38z" fill="#fff3c9"/>'
+:'<path d="M900 658V560" stroke="#263038" stroke-width="12"/><path d="M900 566L972 500l30 6" stroke="#263038" stroke-width="11" fill="none" stroke-linejoin="round"/><path d="M1002 506c16 8 4 22 10 34" stroke="#263038" stroke-width="3" fill="none"/><g transform="rotate(68 1012 556)"><path d="M986 546h50l8 16h-58z" fill="#263038"/><path d="M992 562h46l-6 8h-34z" fill="#fff"/></g><path d="M880 566l-14-8M884 546l-8-14M914 582l16 6" stroke="#fff" stroke-width="5" stroke-linecap="round"/>'}
+<path d="M882 652h36v10h-36z" fill="#263038"/>
+<g transform="translate(0 680)"><g class="car"><g transform="matrix(-1 0 0 1 222 0)"><path d="M4 66h212v8H4z" fill="#1c242a"/><path d="M0 48c0-16 8-22 28-25l24-3 28-25c7-6 13-7 22-7h42c11 0 18 3 25 10l20 21 18 4c11 2 15 9 15 20v23H0z" fill="#fff"/><path d="M0 48h222v18H0z" fill="#dfe6e8"/><path d="M66 20l22-20c4-3 8-4 14-4h10v24zM122-4h22c7 0 12 2 16 7l15 17h-53z" fill="#2a4350"/><path d="M212 38h10v10h-12z" fill="#ff5a36"/><path d="M1 38h13v10H0z" fill="#ffe27a"/><g fill="#071c26"><circle cx="48" cy="66" r="19"/><circle cx="172" cy="66" r="19"/></g><g fill="#b9c6ca"><circle cx="48" cy="66" r="8"/><circle cx="172" cy="66" r="8"/></g></g></g></g>
+${ok?'':`<g transform="translate(430 838) scale(1.12 .8) translate(-166 -432)"><g stroke="#262d33" stroke-width="5" stroke-linecap="round" fill="none"><path d="M70 418l-22-8-14 10M116 388l-10-20 8-12M208 384l20-16 18 2M262 424l22 6 12-8M150 462l-6 16 10 8"/></g><path d="M66 422l18-22 34-14 38 4 30-10 34 12 26 6 20 22-14 22-30 8-24 14-40-4-34 8-28-16-24-4z" fill="#939fa7"/><path d="M76 426l16-20 30-12 36 4 28-8 32 12 24 6 14 18-12 16-28 6-24 12-36-4-32 6-26-14-18-4z" fill="#171d21"/><path d="M92 438l22-14 40-4 36-8 34 10 24 6-6 12-28 6-24 12-36-4-32 6-26-14z" fill="#2f4a5a"/><path d="M126 440l34-8h40" stroke="#ffe08a" stroke-width="4" stroke-linecap="round" fill="none"/></g>
+<ellipse cx="1255" cy="842" rx="116" ry="25" fill="#4da9c4"/><ellipse cx="1244" cy="837" rx="82" ry="14" fill="#83cfe2"/><path d="M1222 842l20-9 26 2 18 8-24 8z" fill="#171d21"/><g fill="none" stroke="#e6f8fc" stroke-width="8" stroke-linecap="round"><path d="M1254 836C1252 790 1232 758 1200 776"/><path d="M1254 836C1256 790 1276 758 1308 776"/><path d="M1254 836V752"/><path d="M1254 836C1250 800 1240 772 1222 762M1254 836C1258 800 1268 772 1286 762" stroke="#9fdcec" stroke-width="5"/></g><g fill="#e6f8fc"><circle cx="1186" cy="796" r="6"/><circle cx="1322" cy="798" r="6"/><circle cx="1172" cy="820" r="4"/><circle cx="1336" cy="822" r="4"/></g>`}`;
+const ISS=[
+{r:[84,456,150,206],m:['Signs','اللوحات'],s:['Damaged sign','لوحة متضررة'],d:['Speed limit sign is cracked and leaning','لوحة السرعة مكسورة ومائلة']},
+{r:[288,784,286,104],m:['Roads','الطرق'],s:['Pothole','حفرة'],d:['Deep pothole with standing water in the near lane','حفرة عميقة فيها ماء في المسار القريب']},
+{r:[610,520,244,152],m:['Waste','النظافة'],s:['Overflowing bin','حاوية ممتلئة'],d:['Container is full, with bags on the pavement','الحاوية ممتلئة والأكياس على الرصيف']},
+{r:[858,476,184,190],m:['Lighting','الإنارة'],s:['Broken streetlight','عمود إنارة مكسور'],d:['Pole has snapped and the lamp is hanging','العمود مكسور والمصباح معلّق']},
+{r:[1124,738,262,140],m:['Water','المياه'],s:['Water leak','تسرب مياه'],d:['Water is coming up through the road','الماء يخرج من سطح الطريق']}];
+const town=$('#city');town.innerHTML=street2(0)+'<path id="fw" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path id="fr" fill="none" stroke="#ff5a36" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>';
+$('#fixed').innerHTML=street2(1);
+let pk='',cur=1,box=[...ISS[1].r],vx=null,sc=1,top0=0,low=0,held=0,due=0;
+const say=()=>{const o=ISS[cur];$('#rep').innerHTML=`<dt>${t('Main category','التصنيف الرئيسي')}</dt><dd>${t(...o.m)}</dd><dt>${t('Sub-category','التصنيف الفرعي')}</dt><dd>${t(...o.s)}</dd><dt>${t('Description','الوصف')}</dt><dd>${t(...o.d)}</dd>`;low=innerWidth>900?0:58;pk=''};
+const place=to=>{const W=town.clientWidth,H=town.clientHeight,c=$('#note'),h=town.getBoundingClientRect(),cw=c.offsetWidth,ch=c.offsetHeight,g=20,m=12,px=r=>[(r[0]-to)*sc,(r[1]-top0)*sc,r[2]*sc,r[3]*sc],rc=e=>{const r=e.getBoundingClientRect();return[r.left-h.left,r.top-h.top,r.width,r.height]};
+ const b=px(ISS[cur].r),rest=ISS.filter((_,i)=>i!==cur).map(o=>px(o.r)),txt=[...document.querySelectorAll('.hero h1>span,.hero .lead>span,.hero .go>a')].map(rc).filter(r=>r[2]),nx=rc($('#next')),ov=(x,y,r)=>Math.max(0,Math.min(x+cw,r[0]+r[2])-Math.max(x,r[0]))*Math.max(0,Math.min(y+ch,r[1]+r[3])-Math.max(y,r[1])),mid=[b[0]+b[2]/2,b[1]+b[3]/2];
+ const best=[['r',b[0]+b[2]+g,mid[1]-ch/2],['l',b[0]-g-cw,mid[1]-ch/2],['t',mid[0]-cw/2,b[1]-g-ch],['b',mid[0]-cw/2,b[1]+b[3]+g]].map(([d,x,y],i)=>{const X=Math.max(m,Math.min(W-cw-m,x)),Y=Math.max(m,Math.min(H-ch-m-(innerWidth>900?0:50),y));return{d,x:X,y:Y,k:i*300+ov(X,Y,b)*3+txt.reduce((a,r)=>a+ov(X,Y,r)*2,0)+rest.reduce((a,r)=>a+ov(X,Y,r)*.25,0)+ov(X,Y,nx)*.6}}).sort((a,z)=>a.k-z.k)[0];
+ c.dataset.s=best.d;c.style.setProperty('--tp',(best.d==='r'||best.d==='l'?Math.max(24,Math.min(ch-24,mid[1]-best.y)):Math.max(28,Math.min(cw-28,mid[0]-best.x))).toFixed(0)+'px');c.style.transform=`translate(${best.x.toFixed(0)}px,${best.y.toFixed(0)}px)`;requestAnimationFrame(()=>c.classList.toggle('go2',!calm))};
+const cam=n=>{const W=town.clientWidth,H=town.clientHeight;if(!W)return;sc=Math.max(W/1600,innerWidth>900?H/900:.74);const vw=W/sc,vh=H/sc;top0=900-vh+low/sc;
+ if(!calm&&n>due){if(due&&n>held){cur=(cur+1)%5;say()}due=n+3400}
+ const q=ISS[cur].r,k=calm?1:.11,to=Math.max(0,Math.min(1600-vw,q[0]+q[2]/2-vw/2));box=box.map((v,i)=>v+(q[i]-v)*k);vx=vx===null?to:vx+(to-vx)*(calm?1:.07);
+ town.setAttribute('viewBox',`${vx.toFixed(1)} ${top0.toFixed(1)} ${vw.toFixed(1)} ${vh.toFixed(1)}`);
+ const key=[cur,to.toFixed(0),W,H,root.lang].join();if(key!==pk){pk=key;place(to)}const[x,y,w,h]=box,c=30,d=`M${x} ${y+c}V${y}H${x+c}M${x+w-c} ${y}H${x+w}V${y+c}M${x+w} ${y+h-c}V${y+h}H${x+w-c}M${x+c} ${y+h}H${x}V${y+h-c}`;$('#fw').setAttribute('d',d);$('#fr').setAttribute('d',d)};
+const choose=(i,ms)=>{held=performance.now()+ms;if(i!==cur){cur=i;say();if(calm)cam(0)}};
+const near=e=>{const b=town.getBoundingClientRect(),x=vx+(e.clientX-b.left)/sc,y=top0+(e.clientY-b.top)/sc;if(y<440)return;let m=1e9,j=0;ISS.forEach((o,i)=>{const d=Math.hypot(x-o.r[0]-o.r[2]/2,(y-o.r[1]-o.r[3]/2)*.8);if(d<m){m=d;j=i}});choose(j,5000)};
+$('.hero').addEventListener('pointermove',e=>e.pointerType==='mouse'&&near(e));$('.hero').addEventListener('click',e=>e.target.closest('a,button')||near(e));
+$('#next').addEventListener('click',()=>choose((cur+1)%5,7000));
+say();cam(0);watch(town,cam);
+
+/* ---------- globe ---------- */
+const LAND=atob('AAAAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAAAAAeAAAAAAAAAAAAAAAAAAAHAAAAAAAAAAAAAEAAAAAADgAAAAAAAAAAAAAwAAAAAAOAAAAAAAAAAAAAgEAAAAAAB8AAAAAAAAAAAAAAAAAAAAAA/gAAAAAAAAAAAAcAMAAAAAAA/AAAAAAAAAAAAAPAAAAAAAAAH+AAAABAAAAAAGB/AAAAAAAAAD/AAAAA8AAAAAB8/4AAAAAAAAAP+AAAAD8AAAAAD//4AAAAAAAAAH/gAAAB/AAAAAA///AAAAAAAAAAf+AAAAH+AAAAAA//+AAAAAAAAAAf/AAAAD/xgAAAAf//gAAAAAAAAAD//AAAAP+GAAAAA//8AAAAAAAAAAD//AAAAf+DAAAAAH/+AAAAAAAAAAB//wAAAH/4wAAAAAf/AAEAAAAAAAAf//AAAAf/xgAAAAAfmAAAAAAAAAAA///AAAAf/4gAAAAALiAAAAAAAAAAAf//wAAAH/8AAAAAAAQAAAAAAAAAAAH//+AAAA//gAAAAAAAAgAAAAAAAAAB///4AAAH/8AAAAAGAB0AAAAAAAAAAH///wAAAf/wAAAAAAAD0AAAAAAAAAAP//+AAAA//wAAAACAwPgAAAAAAAAAAP//wAAAB//4AAAAGOgUAAAAAAAAAAAP/+AAAAB//8AAAAMeiAAAAAAAAAAAAH/+AAAAB//+AAAAKOAAAAAAAAAAAAAD/+AAAAB///AAAAUGAAAAAAAAAAAAAD/4AAAfv///AAAAICAAAAAAAAAAAAAv+AAAD////+AAIBABgAAAAAAAAAAAIfgAAAf////4AGAIgoAAAAAAAAAAADBAAAAP////wABwAcBAAAAAAAAAAADgAAAAD////3AA4A+BAAAAAAAAAAAWAAAAAD////ngB4F8CAAAAAAAAAAH8EIAAAP///8/gHwfgQAAAAAAAAAD4ggAAAD///+f4D8PwAAAAAAAAAAB4BAAAAD///+/8P/f8AAAAAAAAAAHgAAAAAP///3/D///6AAAAAAAAAH4AAAAAD///38////8AAAAAAAAAPwIAAAAH///fP////wAAAAAAAAL/2AAAAA/////////4AAAAAAAAf/+AAAAB/9g//////iAAAAAAAH//wAAAAfwAf/////DAAAAAAA///gAAAAPAD/////xGAAAAAAf//gAAADgy/5////EIAAAAAD//+AAAA8Hv8////uEAAAAAH//+AAAD4nJz////wAAAAAB///QAAA9eHf////yAAAAAf//8AAAP/nv////wAAAAA///mAAH///////4AAAAH//+IAAH///////gAAAB//v4AB3//////8IAAB//38AAh//////4wAQH/8+AAIj/////AgAgf/DwAAE/////ggHH/4YAADr////+QH//wgwAd/////2B//0xhA//////j/////+EAAAAH/////4QAAAA8uufgMD//wAOcfAAP+YAEQfACHAABQ+AEYgAn8QAAAHwAgAPAAA=');
+const dots=[];{let i=0;for(let la=-56;la<=82;la+=2){const m=Math.round(180*Math.cos(la*Math.PI/180));for(let k=0;k<m;k++,i++)if(LAND.charCodeAt(i>>3)>>(7-i%8)&1)dots.push([la,-180+360*k/m])}}
+const V=(la,lo,r=1)=>{la*=Math.PI/180;lo*=Math.PI/180;return[Math.cos(la)*Math.sin(lo)*r,Math.sin(la)*r,Math.cos(la)*Math.cos(lo)*r]};
+const LV=dots.map(d=>V(...d));
+const C=[{e:'Makkah',a:'مكة',p:[21.42,39.83],o:[-1,1.6]},{e:'Riyadh',a:'الرياض',p:[24.71,46.68],o:[1,.2]},{e:'Hong Kong',a:'هونغ كونغ',p:[22.32,114.17],o:[-.3,1.8]},{e:'Oxford',a:'أوكسفورد',p:[51.75,-1.26],o:[-.2,-1.2]}];
+const J=[
+[0,t('Makkah','مكة المكرمة'),t('2022 to 2026','2022 إلى 2026'),t('Umm Al-Qura University','جامعة أم القرى'),t('B.Sc. in Artificial Intelligence, First Class Honors. NeoBalady+, the Arabic text correction and the lip reading projects started here.','بكالوريوس الذكاء الاصطناعي مع مرتبة الشرف الأولى. هنا بدأت مشاريع NeoBalady+ وتصحيح النصوص العربية وقراءة الشفاه.')],
+[1,t('Riyadh','الرياض'),t('Mar to Jul 2025','مارس إلى يوليو 2025'),t('AI internship at Deep Scan Technologies','تدريب ذكاء اصطناعي في Deep Scan Technologies'),t('Built and tested voice AI workflows with n8n and GPT models, including a hotel booking agent that reads and updates a live sheet. For the Nabrah product, split long recordings into segments and corrected their AI transcripts.','بناء واختبار مسارات عمل للذكاء الاصطناعي الصوتي باستخدام n8n ونماذج GPT، منها وكيل لحجز الفنادق يقرأ البيانات ويحدّثها مباشرة. ولمنتج نبرة: تقسيم التسجيلات الطويلة ومراجعة النصوص المفرغة آليًا وتصحيحها.')],
+[2,t('Hong Kong','هونغ كونغ'),t('Jul to Aug 2025','يوليو إلى أغسطس 2025'),t('AI exchange program at The Education University of Hong Kong','برنامج تبادل في الذكاء الاصطناعي، The Education University of Hong Kong'),t('Intensive courses in computer vision and applied AI, together with the SmartGrader prototype.','مقررات مكثفة في الرؤية الحاسوبية والذكاء الاصطناعي التطبيقي، مع بناء النموذج الأولي SmartGrader.')],
+[3,t('Oxford','أوكسفورد'),t('Jul to Aug 2026','يوليو إلى أغسطس 2026'),t('AI Summer School at the University of Oxford','المدرسة الصيفية للذكاء الاصطناعي، جامعة أوكسفورد'),t('The final stage of KAUST Academy’s AI program, six weeks. Computer vision, language models, generative and foundation models, self-supervised learning and graph machine learning, plus supervised research on similarity search.','المرحلة الأخيرة من برنامج أكاديمية كاوست، ستة أسابيع. الرؤية الحاسوبية، والنماذج اللغوية، والنماذج التوليدية والتأسيسية، والتعلم الذاتي الإشراف، وتعلم الآلة على الرسوم البيانية، مع بحث مُشرف عليه في البحث بالتشابه.')],
+[1,t('Riyadh','الرياض'),t('Dec 2026 to Feb 2027, in progress','ديسمبر 2026 إلى فبراير 2027، جارٍ'),t('AI Forward Deployed Engineering at Tuwaiq Academy','هندسة النشر الميداني للذكاء الاصطناعي، أكاديمية طويق'),t('An eight-week bootcamp on taking AI from a customer’s problem to a deployed solution: agents, RAG, MCP, evaluation and integration with existing systems.','معسكر من ثمانية أسابيع ينقل الذكاء الاصطناعي من مشكلة العميل إلى حل منشور: الوكلاء، وRAG، وMCP، والتقييم، والربط مع الأنظمة القائمة.')]];
+$('#stops').innerHTML=J.map((s,i)=>`<button class="stop" type="button" id="stop-${i}" aria-pressed="false" data-c="${s[0]}"><span class="p"><span>${s[1]}</span><span>${s[2]}</span></span><b>${s[3]}</b><span class="d">${s[4]}</span></button>`).join('');
+const gl=$('#globe');let rot=[50,26],aim=null,drag=null,pick=-1,GX;
+const slerp=(a,b,u)=>{const w=Math.acos(Math.min(1,a[0]*b[0]+a[1]*b[1]+a[2]*b[2])),s=Math.sin(w)||1,k=1+.16*Math.sin(Math.PI*u)*w,p=Math.sin((1-u)*w)/s,q=Math.sin(u*w)/s;return[0,1,2].map(i=>(a[i]*p+b[i]*q)*k)};
+const route=[0,1,2,3,1].map(i=>V(...C[i].p));
+const earth=()=>{if(!GX)return;const[x,W]=GX,R=W*.43,m=W/2;if(aim){const dx=((aim[0]-rot[0]+540)%360)-180,dy=aim[1]-rot[1];rot[0]+=calm?dx:dx*.07;rot[1]+=calm?dy:dy*.07;if(Math.abs(dx)+Math.abs(dy)<.05)aim=null}
+ const a=rot[0]*Math.PI/180,b=rot[1]*Math.PI/180,ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b),P2=v=>{const X=v[0]*ca-v[2]*sa,Z=v[0]*sa+v[2]*ca;return[m+X*R,m-(v[1]*cb-Z*sb)*R,v[1]*sb+Z*cb]};
+ x.clearRect(0,0,W,W);const g=x.createRadialGradient(m-R*.4,m-R*.45,R*.1,m,m,R);g.addColorStop(0,'#1b5566');g.addColorStop(1,'#0c2e3b');x.fillStyle=g;x.beginPath();x.arc(m,m,R,0,7);x.fill();
+ const s=Math.max(1,W*.0036);x.fillStyle='#dcf1f3';for(const v of LV){const p=P2(v);if(p[2]>0){x.globalAlpha=.28+.72*p[2];x.beginPath();x.arc(p[0],p[1],s,0,7);x.fill()}}x.globalAlpha=1;
+ x.strokeStyle='#ff5a36';x.lineWidth=Math.max(2,W*.005);x.lineCap='round';for(let i=0;i<4;i++){x.beginPath();let on=false;for(let u=0;u<=40;u++){const p=P2(slerp(route[i],route[i+1],u/40)),vis=p[2]>0||Math.hypot(p[0]-m,p[1]-m)>R;vis?on?x.lineTo(p[0],p[1]):x.moveTo(p[0],p[1]):0;on=vis}x.stroke()}
+ const f=Math.max(14,W*.031);x.font=`700 ${f}px Alexandria,sans-serif`;x.textBaseline='middle';C.forEach((c,i)=>{const p=P2(V(...c.p));if(p[2]<0)return;const sel=pick===i;x.fillStyle=sel?'#ff5a36':'#fff';x.beginPath();x.arc(p[0],p[1],sel?f*.62:f*.42,0,7);x.fill();const n=isAr()?c.a:c.e,o=c.o;x.direction=isAr()?'rtl':'ltr';x.textAlign='center';const w=x.measureText(n).width,cx=p[0]+(Math.abs(o[0])===1?o[0]*(w/2+f*.8):o[0]*f),cy=p[1]+o[1]*f*.85;x.lineWidth=5;x.strokeStyle='#0c2e3b';x.strokeText(n,cx,cy);x.fillStyle='#fff';x.fillText(n,cx,cy)})};
+document.querySelectorAll('.stop').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.stop').forEach(o=>o.setAttribute('aria-pressed',o===b));pick=+b.dataset.c;const p=C[pick].p;aim=[p[1],p[0]*.8];if(calm)earth()}));
+gl.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY,...rot];aim=null;gl.setPointerCapture(e.pointerId)});
+gl.addEventListener('pointermove',e=>{if(drag){rot=[drag[2]-(e.clientX-drag[0])*.35,Math.max(-70,Math.min(70,drag[3]+(e.clientY-drag[1])*.35))];if(calm)earth()}});
+for(const n of['pointerup','pointercancel'])gl.addEventListener(n,()=>drag=null);
+watch(gl,earth);
+
+/* ---------- university ---------- */
+const M=(y,m)=>(y-2022)*12+m-8,span=55;
+const T=[[t('Degree, Umm Al-Qura University','الدراسة، جامعة أم القرى'),M(2022,8),M(2026,7)],[t('Lip reading and text correction','قراءة الشفاه وتصحيح النصوص'),M(2024,12),M(2025,3)],[t('Internship, Deep Scan','التدريب، Deep Scan'),M(2025,3),M(2025,8)],[t('Hong Kong and SmartGrader','هونغ كونغ وSmartGrader'),M(2025,7),M(2025,9)],[t('NeoBalady+','NeoBalady+'),M(2025,9),M(2026,7)],[t('Oxford and Gaia research','أوكسفورد وبحث Gaia'),M(2026,7),M(2026,9)],[t('Tuwaiq bootcamp, in progress','معسكر طويق، جارٍ'),M(2026,12),M(2027,3),1]];
+const pc=v=>Math.max(0,Math.min(100,v/span*100)).toFixed(2)+'%';
+$('#tl').innerHTML=`<div class="yr"><span></span><u>${[2023,2024,2025,2026,2027].map(y=>`<span style="inset-inline-start:${pc(M(y,1))}">${y}</span>`).join('')}</u></div>`+T.map(r=>`<div${r[3]?' class="now"':''}><span>${r[0]}</span><u><i style="inset-inline-start:${pc(r[1])};width:${pc(Math.min(r[2],span)-r[1])}"></i></u></div>`).join('');
+$('#cert').innerHTML=[['Computer Vision','الرؤية الحاسوبية','Advanced AI and ML, Lady Margaret Hall, Oxford','ذكاء اصطناعي وتعلم آلة متقدم، Lady Margaret Hall، أوكسفورد'],['Natural Language Processing','معالجة اللغة الطبيعية','Advanced AI and ML, Lady Margaret Hall, Oxford','ذكاء اصطناعي وتعلم آلة متقدم، Lady Margaret Hall، أوكسفورد'],['AI training, 80+ hours','تدريب الذكاء الاصطناعي، أكثر من 80 ساعة','KAUST Academy, with Distinction','أكاديمية كاوست، بتميّز'],['Machine Learning Specialization','تخصص تعلم الآلة','DeepLearning.AI','DeepLearning.AI']].map(c=>`<p><b>${t(c[0],c[1])}</b>${t(c[2],c[3])}</p>`).join('');
+
+/* ---------- skills ---------- */
+const TC=['Text correction','تصحيح النصوص'],LR=['Lip reading','قراءة الشفاه'],DS=['Deep Scan','Deep Scan'],NB=['NeoBalady+','NeoBalady+'],SG=['SmartGrader','SmartGrader'],GA=['Gaia','Gaia'],OX=['Studied at Oxford','دراسة في أوكسفورد'],TW=['Tuwaiq, now','طويق، حاليًا'],NT=['NeoBalady+ team','فريق NeoBalady+'];
+const G=[[['Computer vision','الرؤية الحاسوبية'],[[['Image classification','تصنيف الصور'],NB],[['Vision-language models','النماذج البصرية اللغوية'],NB],[['Object detection','كشف الأجسام'],SG],[['OCR','قراءة النص من الصور'],SG],[['Video models','نماذج الفيديو'],LR],[['Image segmentation','تجزئة الصور']]]],
+[['Language and generative AI','اللغة والذكاء التوليدي'],[[['Fine-tuning','ضبط النماذج'],TC,LR],[['Arabic NLP','معالجة العربية'],TC],[['LLM APIs and prompting','واجهات النماذج وكتابة الأوامر'],DS,SG],[['Voice agents','الوكلاء الصوتيون'],DS],[['Speech to text','تحويل الصوت إلى نص'],DS],[['RAG','RAG'],NT,TW]]],
+[['Models','النماذج'],[[['Qwen2-VL','Qwen2-VL'],NB],[['AraT5v2','AraT5v2'],TC],[['R(2+1)D','R(2+1)D'],LR],[['YOLO','YOLO'],SG],[['TrOCR, EasyOCR','TrOCR, EasyOCR'],SG],[['GPT-4 Turbo','GPT-4 Turbo'],SG],[['Whisper','Whisper']]]],
+[['Tools','الأدوات'],[[['Python','Python'],['All projects','كل المشاريع']],[['PyTorch','PyTorch'],NB,LR],[['Hugging Face Transformers','Hugging Face Transformers'],NB,TC],[['FAISS, NumPy','FAISS, NumPy'],GA],[['n8n, webhooks','n8n, webhooks'],DS],[['Gradio','Gradio'],SG],[['Git','Git'],['GitHub','GitHub']]]]];
+$('#groups').innerHTML=G.map(g=>`<div><h3>${t(...g[0])}</h3><ul>${g[1].map(([n,...w])=>`<li><b>${t(...n)}</b><small>${t(w.map(v=>v[0]).join(', '),w.map(v=>v[1]).join('، '))}</small></li>`).join('')}</ul></div>`).join('')+'';
+$('#skills .in').insertAdjacentHTML('beforeend',`<p class="lead" style="margin-top:34px">${t('Languages: Arabic (native), English (professional).','اللغات: العربية (اللغة الأم)، الإنجليزية (مستوى مهني).')}</p>`);
+
+/* ---------- language, resize ---------- */
+const still=()=>{GX=fit(gl);earth()};
+const lang=l=>{root.lang=l;root.dir=l==='ar'?'rtl':'ltr';document.title=l==='ar'?'بورتفوليو نايف':'Naif Portfolio';try{localStorage.setItem('naif-lang',l)}catch{}vx=null;say();cam(0);still()};
+$('#lang').addEventListener('click',()=>lang(isAr()?'en':'ar'));
+let was='en';try{was=localStorage.getItem('naif-lang')||'en'}catch{}
+if(was==='ar')lang('ar');else still();
+let wide=innerWidth,rz;addEventListener('resize',()=>{if(innerWidth===wide)return;wide=innerWidth;clearTimeout(rz);rz=setTimeout(()=>{vx=null;say();cam(0);still()},120)});
+document.fonts?.ready.then(()=>{earth();pk='';cam(performance.now())});
+}
+</script>
+</body>
+</html>
